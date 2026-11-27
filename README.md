@@ -21,6 +21,8 @@ const vicente = {
 };
 ```
 
+<img src="assets/fortune.svg" width="100%" alt="$ fortune" />
+
 ## `$ ls ~/tecnologias`
 
 <div align="center">
