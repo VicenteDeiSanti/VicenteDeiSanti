@@ -58,6 +58,16 @@ const vicente = {
   Feito com JavaScript, HTML e CSS.
 ```
 
+## `$ spotify --tocando-agora`
+
+<div align="center">
+
+<a href="https://open.spotify.com/user/x5jazlnbno2ho0d4lfzzlj8le" target="_blank">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=x5jazlnbno2ho0d4lfzzlj8le&theme=spotify&time=0&unique=1&footer=wave" alt="Spotify recently played" />
+</a>
+
+</div>
+
 ## `$ ping vicente`
 
 <div align="center">
