@@ -8,7 +8,7 @@
   </style>
   <rect x="60" y="10" width="880" height="110" rx="12" fill="#0d1117" stroke="#30363d"/>
   <text x="90" y="52" class="mono" font-size="18" fill="#27c93f">vicente@github<tspan fill="#c9d1d9">:</tspan><tspan fill="#4facfe">~</tspan><tspan fill="#c9d1d9">$ fortune</tspan><tspan class="cur" fill="#c9d1d9"> █</tspan></text>
-  <text x="90" y="92" class="mono f" style="animation-delay:0s" font-size="20" fill="#ffbd2e">Django é Django, REST é REST. 🐍</text>
+  <text x="90" y="92" class="mono f" style="animation-delay:0s" font-size="20" fill="#ffbd2e">Django é Django, REST é REST.</text>
   <text x="90" y="92" class="mono f" style="animation-delay:5s" font-size="20" fill="#ffbd2e">Funciona na minha máquina. 🤷</text>
   <text x="90" y="92" class="mono f" style="animation-delay:10s" font-size="20" fill="#ffbd2e">Não é bug, é feature não documentada. 🐛</text>
   <text x="90" y="92" class="mono f" style="animation-delay:15s" font-size="20" fill="#ffbd2e">Corrigi 1 bug, apareceram mais 12. 🐞</text>
