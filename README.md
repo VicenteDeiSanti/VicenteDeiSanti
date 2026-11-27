@@ -2,70 +2,72 @@
 
 <img src="assets/header-terminal.svg" width="100%" alt="Vicente Dei Santi"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2C93D6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Vicente+%F0%9F%91%8B;Aprendiz+t%C3%A9cnico+na+Bosch;Sistemas+de+Informa%C3%A7%C3%A3o+na+PUC-Campinas;Back-end%2C+Front-end+e+Mobile" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=27C93F&center=true&vCenter=true&width=650&lines=%3E+Ol%C3%A1!+Eu+sou+o+Vicente+%F0%9F%91%8B;%3E+Aprendiz+t%C3%A9cnico+na+Bosch;%3E+Sistemas+de+Informa%C3%A7%C3%A3o+na+PUC-Campinas;%3E+Back-end%2C+Front-end+e+Mobile" alt="Typing SVG" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=VicenteDeiSanti&color=27c93f&style=for-the-badge&label=VISITAS" />
 
 </div>
 
----
+## `$ cat sobre_mim.js`
 
-## 🙋‍♂️ Sobre mim
+```js
+const vicente = {
+  trabalho:   "Aprendiz técnico @ Bosch (Campinas)",
+  faculdade:  "Sistemas de Informação @ PUC-Campinas",
+  tecnico:    "Desenvolvimento de Sistemas @ COTIL ✔",
+  aprendendo: ["back-end", "front-end", "mobile"],
+  curte:      ["criar jogos", "jogar com os amigos 🎮"],
+  status:     "sempre aprendendo algo novo 🚀",
+};
+```
 
-- 💼 **Aprendiz técnico** na **Bosch**, em Campinas
-- 🎓 Cursando **Sistemas de Informação** na **PUC-Campinas**
-- 🏫 Técnico em **Desenvolvimento de Sistemas** pelo **COTIL**
-- 🌱 Aprendendo cada vez mais sobre **back-end**, **front-end** e **mobile**
-- 🎮 Gosto de criar jogos e projetos para jogar com os amigos
-- 📫 Fale comigo pelos contatos lá embaixo!
-
----
-
-## 🛠️ Tecnologias
+## `$ ls ~/tecnologias`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,html,css,python,django,java,flutter,dart,git,github,vscode&perline=11" />
+| 🎨 Front-end | ⚙️ Back-end | 📱 Mobile | 🧰 Ferramentas |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" /> | <img src="https://skillicons.dev/icons?i=python,django,java&theme=dark" /> | <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" /> |
 
 </div>
 
----
-
-## 📊 Estatísticas
+## `$ git log --stats`
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=VicenteDeiSanti&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&include_all_commits=true&count_private=true"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VicenteDeiSanti&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=6"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=VicenteDeiSanti&show_icons=true&locale=pt-br&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&icon_color=27c93f&border_color=30363d&ring_color=27c93f"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VicenteDeiSanti&layout=compact&locale=pt-br&langs_count=6&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&border_color=30363d"/>
 
-<img src="https://streak-stats.demolab.com?user=VicenteDeiSanti&theme=tokyonight&hide_border=true&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com?user=VicenteDeiSanti&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=27c93f&fire=ffbd2e&currStreakNum=4facfe&sideNums=4facfe&currStreakLabel=27c93f&sideLabels=c9d1d9&dates=8b949e" />
 
 </div>
 
----
-
-## 🚀 Projeto em destaque
+## `$ ./projetos --destaque`
 
 <div align="center">
 
 <a href="https://github.com/VicenteDeiSanti/TabuleiroEmRede">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VicenteDeiSanti&repo=TabuleiroEmRede&theme=tokyonight&hide_border=true&locale=pt-br" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VicenteDeiSanti&repo=TabuleiroEmRede&locale=pt-br&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&icon_color=27c93f&border_color=30363d" />
 </a>
 
 </div>
 
-> 🎲 **TabuleiroEmRede** — vários jogos com um servidor para jogar com os amigos de forma prática e incrível! Feito com JavaScript, HTML e CSS.
+```diff
++ 🎲 TabuleiroEmRede
+  Vários jogos com um servidor para jogar com os amigos de forma prática e incrível!
+  Feito com JavaScript, HTML e CSS.
+```
 
----
-
-## 📫 Contatos
+## `$ ping vicente`
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/vicente-dei-santi-montanheiro-14935b374/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/vicente_dei_santi_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="mailto:vicentedeisantimontanheiro@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/vicente-dei-santi-montanheiro-14935b374/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4facfe" /></a>
+<a href="https://www.instagram.com/vicente_dei_santi_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="mailto:vicentedeisantimontanheiro@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=27c93f" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=VicenteDeiSanti&color=2c93d6&style=flat-square&label=Visitas+no+perfil" />
+<img src="assets/footer-terminal.svg" width="100%" alt="valeu pela visita!"/>
 
 </div>
