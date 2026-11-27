@@ -35,7 +35,7 @@ const vicente = {
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=VicenteDeiSanti&show_icons=true&locale=pt-br&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&icon_color=27c93f&border_color=30363d&ring_color=27c93f"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=VicenteDeiSanti&show_icons=true&locale=pt-br&custom_title=Minhas%20estat%C3%ADsticas&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&icon_color=27c93f&border_color=30363d&ring_color=27c93f"/>
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VicenteDeiSanti&layout=compact&locale=pt-br&langs_count=6&bg_color=0d1117&title_color=4facfe&text_color=c9d1d9&border_color=30363d"/>
 
 <img src="https://streak-stats.demolab.com?user=VicenteDeiSanti&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=27c93f&fire=ffbd2e&currStreakNum=4facfe&sideNums=4facfe&currStreakLabel=27c93f&sideLabels=c9d1d9&dates=8b949e" />
