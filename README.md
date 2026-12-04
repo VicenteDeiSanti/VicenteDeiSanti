@@ -16,8 +16,8 @@ const vicente = {
   faculdade:  "Sistemas de Informação @ PUC-Campinas",
   tecnico:    "Desenvolvimento de Sistemas @ COTIL ✔",
   aprendendo: ["back-end", "front-end", "mobile"],
-  curte:      ["criar jogos", "jogar com os amigos 🎮"],
-  status:     "sempre aprendendo algo novo 🚀",
+  curte:      ["criar jogos", "jogar com os amigos"],
+  status:     "sempre aprendendo algo novo",
 };
 ```
 
